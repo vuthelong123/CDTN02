@@ -1,0 +1,45 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build outputs
+dist/
+build/
+*.egg-info/
+
+# Environment files (chặn tất cả file .env và bản sao như .env (1), chỉ giữ lại .env.example)
+.env
+.env*
+**/.env
+**/.env*
+!.env.example
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Scratch and temporary scripts
+scratch/
+scratch_*
+local_db_store.json
+Backend/local_db_store.json
+
+# Microsoft Office temporary lock files
+~$*
+**/~$*
+
+

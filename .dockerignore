@@ -1,0 +1,31 @@
+# Git & IDE
+.git
+.gitignore
+.vscode
+.idea
+*.md
+
+# Secrets & local database snapshots (TUYỆT ĐỐI không đóng gói vào Docker image)
+.env
+.env*
+**/.env
+**/.env*
+local_db_store.json
+Backend/local_db_store.json
+Backend/uploads/
+
+# Dependencies & Build caches (sẽ build sạch bên trong Docker)
+node_modules
+frontend/node_modules
+frontend/dist
+**/__pycache__
+**/*.pyc
+**/*.pyo
+venv
+.venv
+
+# Tài liệu & test không cần khi chạy production
+tailieu
+test
+*.bat
+run.py
